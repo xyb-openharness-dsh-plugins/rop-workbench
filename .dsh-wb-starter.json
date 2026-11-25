@@ -1,0 +1,8 @@
+{
+  "starter": "dsh-wb-cli",
+  "version": "1.10.0-rc.70",
+  "revision": "67e6e10ff04c181e9ce0fad9be314c0da1217464",
+  "dirty": false,
+  "generatedAt": "2026-11-25T10:50:13.806Z",
+  "updatePolicy": "Business project is a snapshot; compare changes before merging starter updates."
+}

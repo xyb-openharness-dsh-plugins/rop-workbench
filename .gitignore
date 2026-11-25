@@ -1,0 +1,19 @@
+node_modules/
+*.tgz
+.DS_Store
+.env
+.env.*
+!.env.example
+_private/
+.secrets
+.secrets/
+input/
+output/
+*.sqlite
+!research/**/*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# 本地代码索引产物（不随包分发）
+.codebase-memory/

@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/rop-workbench",
+  "title": "早产儿视网膜病（ROP）患儿家庭工作台",
+  "businessWidth": 0.65,
+  "targetUsers": "早产儿家长（代记主体）",
+  "coreFlow": [
+    "看板看筛查时间窗与下次复查",
+    "记录一次筛查/生长/治疗",
+    "复诊前生成整理页"
+  ],
+  "layoutMode": "business-first",
+  "packageName": "@xyb-community/rop-workbench",
+  "scenario": "记录筛查节点与分期原文、矫正月龄与生长、随访与治疗，复诊前一页整理",
+  "slug": "rop-workbench",
+  "completion": "复诊时能说清筛查节点完成情况、分期原文与随访安排",
+  "description": "早产儿视网膜病（ROP）患儿家庭的本机优先工作台：筛查时间窗与分期记录、矫正月龄与生长、随访与治疗记录、低视力康复与助学支持"
+}

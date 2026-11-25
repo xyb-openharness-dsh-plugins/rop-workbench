@@ -1,0 +1,3 @@
+- insert:
+    - id: rop-workbench-main
+      name: "@xyb-community/rop-workbench"
