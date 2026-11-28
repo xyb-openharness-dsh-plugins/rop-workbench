@@ -1,8 +1,11 @@
-# 早产儿视网膜病（ROP）患儿家庭工作台
+# 小早瞳宝 RopPal · 早产儿视网膜病（ROP）患儿家庭工作台
 
-早产儿视网膜病（ROP）患儿家庭的本机优先工作台：筛查时间窗与分期记录、矫正月龄与生长、随访与治疗记录、低视力康复与助学支持
+> 早产儿视网膜病（ROP · 罕见病 R3 #71）患儿家庭的本机优先家长代记工作台：出生胎龄（GA）/出生体重（BW）与矫正胎龄（PMA）时间窗对照推算、ICROP3 国际分类双眼分轨分期原文照抄、NICU 氧饱和度 SpO2 90%–94% 波动日志、玻璃体腔抗 VEGF 注药后周边血管化推进与复发窗口监测、视网膜周边激光光凝与学龄屈光参差/斜弱视随访、低视力辅具与助学环境支持。
 
-这是接入骨架，尚未实现真实业务。初始化后先将 [项目设计提示词](docs/DESIGN-PROMPT.md) 交给当前Agent；它应展示实际路径并以已有用户/场景/流程素材对齐设计者、研究与取舍原则。癌种项目另有 [完整专用提示词](prompts/NEW-CANCER-WORKBENCH.md)。需求见 [BRIEF](docs/BRIEF.md)，规格见 [SPEC](docs/SPEC.md)，任务见 [TASKS](docs/TASKS.md)；先读 [AGENTS](AGENTS.md)。CLI输出交接与首问，实际对话由Agent接续。
+**产品定名**：**小早瞳宝 RopPal**（承接 M0–M2 既有 G1 草案与原型，推进 M3–M7 生产级全栈落地）。  
+**诚实声明**：**0 患者/家属访谈 · 0 临床医生审校**（延续 `docs/USER-RESEARCH.md` 铁律；所有界面演示档案均为合成虚构数据，仅作病历归档、时间窗推算、双眼分期原文抄录与复诊沟通准备，绝不生成任何诊断、严重程度判断、因果推导或处方建议）。
+
+需求见 [BRIEF](docs/BRIEF.md)，规格见 [SPEC](docs/SPEC.md)，接管续建计划见 [DEV-PLAN](docs/DEV-PLAN.md)，强约束清单见 [DEV-REQUIREMENTS](docs/DEV-REQUIREMENTS-2026-11-28.md)，任务见 [TASKS](docs/TASKS.md)；开发基线先读 [AGENTS](AGENTS.md)。
 
 ## 疾病概要
 

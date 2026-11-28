@@ -1,7 +1,7 @@
 {
   "name": "@xyb-community/rop-workbench",
   "version": "0.1.0",
-  "description": "早产儿视网膜病（ROP）患儿家庭的本机优先工作台：筛查时间窗与分期记录、矫正月龄与生长、随访与治疗记录、低视力康复与助学支持",
+  "description": "早产儿视网膜病（ROP · 小早瞳宝 RopPal · 罕见病 R3 #71）患儿家庭的本机优先工作台：双口径筛查时间窗与 ICROP 分区分期原文照录、矫正月龄与生长、散瞳验光与眼轴随访、低视力康复与助学支持、临床研究粗筛与复诊准备",
   "private": true,
   "type": "module",
   "main": "./dsh/index.js",
@@ -14,13 +14,16 @@
   "files": [
     "dsh",
     "lib",
+    "public",
+    "schema",
+    "research",
     "assets",
     "cordis.patch.yml",
     "README.md",
     "NOTICE.md"
   ],
   "scripts": {
-    "check": "node --check dsh/index.js && node --check lib/client.js && node scripts/check-workbench-package.mjs . && node scripts/check-host-contract.mjs && node scripts/smoke-activate.mjs && node scripts/check-probe-coverage.mjs && node scripts/check-version-literal.mjs && node scripts/check-static-refs.mjs && node scripts/check-choice-limit.mjs && node scripts/check-assertion-strength.mjs && node scripts/check-derivative-leftovers.mjs . && node scripts/check-trial-snapshot.mjs . --if-present && node scripts/check-primer-links.mjs && node scripts/check-agent-pane-contract.mjs . && node scripts/check-data-dir.mjs . && node scripts/check-trial-chain.mjs . && node scripts/check-trial-matching.mjs . && node scripts/check-patient-create.mjs . && node scripts/check-schema-words.mjs . && node scripts/check-placeholder-free.mjs . && node scripts/check-wording.mjs . && node scripts/check-ui-parity.mjs && node scripts/check-route-prefix.mjs",
+    "check": "node scripts/check-frontend-syntax.mjs . && node scripts/check-css-classes.mjs . && node --check dsh/index.js && node --check lib/client.js && node scripts/check-workbench-package.mjs . && node scripts/check-host-contract.mjs && node scripts/smoke-activate.mjs && node scripts/check-probe-coverage.mjs && node scripts/check-version-literal.mjs && node scripts/check-static-refs.mjs && node scripts/check-choice-limit.mjs && node scripts/check-assertion-strength.mjs && node scripts/check-derivative-leftovers.mjs . && node scripts/check-trial-snapshot.mjs . --if-present && node scripts/check-primer-links.mjs && node scripts/check-agent-pane-contract.mjs . && node scripts/check-data-dir.mjs . && node scripts/check-trial-chain.mjs . && node scripts/check-trial-matching.mjs . && node scripts/check-patient-create.mjs . && node scripts/check-schema-words.mjs . && node scripts/check-placeholder-free.mjs . && node scripts/check-wording.mjs . && node scripts/check-ui-parity.mjs && node scripts/check-route-prefix.mjs",
     "check:version-literal": "node scripts/check-version-literal.mjs",
     "check:host": "node scripts/check-host-contract.mjs",
     "check:static-refs": "node scripts/check-static-refs.mjs",
